@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Stiamo calmi</name>
+  <author>kenciccio</author>
+  <packageId>kenciccio.stiamocalmi</packageId>
+  
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  
+  <description>
+    [Aggiornato v1.6] Permette interazioni sociali avanzate per mitigare i crolli mentali. 
+    Compatibile con le nuove meccaniche di Odyssey.
+  </description>
+
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+</ModMetaData>

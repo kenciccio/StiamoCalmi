@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <StiamoCalmi_ModLoaded>Stiamo calmi: Mod caricata con successo nella versione 1.6!</StiamoCalmi_ModLoaded>
+  <StiamoCalmi_PatchApplied>Stiamo calmi: Patch Harmony applicate!</StiamoCalmi_PatchApplied>
+  <StiamoCalmi_TryToCalm>Tenta di calmare {0}</StiamoCalmi_TryToCalm>
+  <StiamoCalmi_StartToTalk>{0} ha iniziato a parlare con {1}</StiamoCalmi_StartToTalk>
+  <StiamoCalmi_CalmSuccess>{0} ha calmato {1}</StiamoCalmi_CalmSuccess>
+  <StiamoCalmi_CalmFail>{0} ha fallito nel calmare {1}</StiamoCalmi_CalmFail>
+  <StiamoCalmi_Cooldown_Finished>È nuovamente possibile cercare di far ragionare {0}.</StiamoCalmi_Cooldown_Finished>
+  <StiamoCalmi_Frase1>Respira profondamente, andrà tutto bene...</StiamoCalmi_Frase1>
+  <StiamoCalmi_Frase2>Ascoltami, non peggiorare le cose.</StiamoCalmi_Frase2>
+  <StiamoCalmi_Frase3>Abbiamo bisogno di te, torna in te!</StiamoCalmi_Frase3>
+  <StiamoCalmi_Frase4>Pensa alla colonia, non siamo tuoi nemici.</StiamoCalmi_Frase4>
+  <StiamoCalmi_Risposta1>LASCIAMI STARE!</StiamoCalmi_Risposta1>
+  <StiamoCalmi_Risposta2>Non capite... nessuno capisce!</StiamoCalmi_Risposta2>
+  <StiamoCalmi_Risposta3>Vattene via!</StiamoCalmi_Risposta3>
+  <StiamoCalmi_Risposta4>*urla incoerenti*</StiamoCalmi_Risposta4>
+</LanguageData>

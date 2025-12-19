@@ -1,0 +1,8 @@
+C:\Games\RimWorld\Mods\CalmaColono\Assemblies\CalmaColono.dll
+C:\Games\RimWorld\Mods\CalmaColono\Assemblies\CalmaColono.pdb
+C:\Games\RimWorld\Mods\CalmaColono\Source\CalmaColono\obj\Debug\CalmaColono.csproj.AssemblyReference.cache
+C:\Games\RimWorld\Mods\CalmaColono\Source\CalmaColono\obj\Debug\CalmaColono.csproj.CoreCompileInputs.cache
+C:\Games\RimWorld\Mods\CalmaColono\Source\CalmaColono\obj\Debug\CalmaColono.dll
+C:\Games\RimWorld\Mods\CalmaColono\Source\CalmaColono\obj\Debug\CalmaColono.pdb
+C:\Games\RimWorld\Mods\CalmaColono\1.6\Assemblies\CalmaColono.dll
+C:\Games\RimWorld\Mods\CalmaColono\1.6\Assemblies\CalmaColono.pdb

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <StiamoCalmi_ModLoaded>Keep calm: Mod successfully loaded for version 1.6!</StiamoCalmi_ModLoaded>
+  <StiamoCalmi_PatchApplied>Keep calm: Harmony patches applied!</StiamoCalmi_PatchApplied>
+  <StiamoCalmi_TryToCalm>Attempt to calm {0}</StiamoCalmi_TryToCalm>
+  <StiamoCalmi_StartToTalk>{0} started talking to {1}</StiamoCalmi_StartToTalk>
+  <StiamoCalmi_CalmSuccess>{0} successfully calmed {1}</StiamoCalmi_CalmSuccess>
+  <StiamoCalmi_CalmFail>{0} failed to calm {1}</StiamoCalmi_CalmFail>
+  <StiamoCalmi_Cooldown_Finished>It is now possible to try to reason with {0} again.</StiamoCalmi_Cooldown_Finished>
+  <StiamoCalmi_Frase1>Take a deep breath, it's going to be okay...</StiamoCalmi_Frase1>
+  <StiamoCalmi_Frase2>Listen to me, don't make this worse.</StiamoCalmi_Frase2>
+  <StiamoCalmi_Frase3>We need you, snap out of it!</StiamoCalmi_Frase3>
+  <StiamoCalmi_Frase4>Think about the colony, we aren't your enemies.</StiamoCalmi_Frase4>
+  <StiamoCalmi_Risposta1>LEAVE ME ALONE!</StiamoCalmi_Risposta1>
+  <StiamoCalmi_Risposta2>You don't understand... nobody does!</StiamoCalmi_Risposta2>
+  <StiamoCalmi_Risposta3>Get away from me!</StiamoCalmi_Risposta3>
+  <StiamoCalmi_Risposta4>*incoherent screaming*</StiamoCalmi_Risposta4>
+</LanguageData>
